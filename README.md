@@ -58,9 +58,9 @@ We are a creative film production and media business focused on producing, licen
 
 \<div align="center">
 
-\<a href="mailto\:patakapictures\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-CONTACT%20US-D4AF37?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-CONTACT%20US-D4AF37?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+\<a href="mailto\:patakapictures\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-CONTACT%20US-D4AF37?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-CONTACT%20US-D4AF37?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Contact us by email" /> \</a>
 
-\<img src="[https://img.shields.io/badge/LOCATION-Hyderabad%2C%20India-black?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/LOCATION-Hyderabad%2C%20India-black?style=for-the-badge\&logo=googlemaps\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/LOCATION-Hyderabad%2C%20India-black?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/LOCATION-Hyderabad%2C%20India-black?style=for-the-badge\&logo=googlemaps\&logoColor=white)" alt="Hyderabad, India" />
 
 ---
 
