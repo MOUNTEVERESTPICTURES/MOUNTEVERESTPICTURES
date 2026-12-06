@@ -1,22 +1,22 @@
-&#x20;\<div align="center">
 
 # 🎬 MOUNT EVEREST PICTURES
 
 ### SARA MEHDI
-
 **Founder & Proprietor**
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=22&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&lines=Creating+Stories.+Inspiring+Audiences.;Film+Production+%7C+Media+%7C+Entertainment;Bringing+Stories+to+Life](https://readme-typing-svg.demolab.com?font=Georgia\&weight=700\&size=22\&duration=3000\&pause=1000\&color=D4AF37\&center=true\&vCenter=true\&width=650\&lines=Creating+Stories.+Inspiring+Audiences.;Film+Production+%7C+Media+%7C+Entertainment;Bringing+Stories+to+Life)." alt="Animated tagline" />
+![Animated tagline](https://readme-typing-svg.demolab.com?font=Georgia&weight=700&size=22&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&lines=Creating+Stories.+Inspiring+Audiences.;Film+Production+%7C+Media+%7C+Entertainment;Bringing+Stories+to+Life.)
 
-\<img src="[https://img.shields.io/badge/INDIAN%20MEDIA%20BUSINESS-Hyderabad%2C%20India-D4AF37?style=for-the-badge](https://img.shields.io/badge/INDIAN%20MEDIA%20BUSINESS-Hyderabad%2C%20India-D4AF37?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/INDUSTRY-Film%20%26%20Entertainment-black?style=for-the-badge](https://img.shields.io/badge/INDUSTRY-Film%20%26%20Entertainment-black?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/ESTABLISHED-2022-D4AF37?style=for-the-badge](https://img.shields.io/badge/ESTABLISHED-2022-D4AF37?style=for-the-badge)" />
+![Indian Media Business](https://img.shields.io/badge/INDIAN%20MEDIA%20BUSINESS-Hyderabad%2C%20India-D4AF37?style=for-the-badge)
+
+![Industry](https://img.shields.io/badge/INDUSTRY-Film%20%26%20Entertainment-black?style=for-the-badge)
+
+![Established](https://img.shields.io/badge/ESTABLISHED-2022-D4AF37?style=for-the-badge)
 
 ---
 
-**🎥 CREATING STORIES. INSPIRING AUDIENCES.**
+## 🎥 CREATING STORIES. INSPIRING AUDIENCES.
 
 *Welcome to Mount Everest Pictures!*
-
-\</div>
 
 We are a creative film production and media business focused on producing, licensing and delivering quality entertainment content. Our vision is to bring creative ideas to life through the power of film, media and storytelling.
 
@@ -24,14 +24,14 @@ We are a creative film production and media business focused on producing, licen
 
 ## 🏢 About Our Business
 
-| **Business Information** | **Details**                     |
-| :----------------------- | :------------------------------ |
-| 🏢 Business Name         | **MOUNT EVEREST PICTURES**      |
-| 👤 Proprietor            | **SARA MEHDI**                  |
-| 📋 Business Type         | Proprietorship                  |
-| 🎬 Industry              | Film Production & Entertainment |
-| 📅 Established           | 17 February 2022                |
-| 📍 Location              | Hyderabad, Telangana, India     |
+| Business Information | Details |
+|:---|:---|
+| 🏢 Business Name | **MOUNT EVEREST PICTURES** |
+| 👤 Proprietor | **SARA MEHDI** |
+| 📋 Business Type | Proprietorship |
+| 🎬 Industry | Film Production & Entertainment |
+| 📅 Established | 17 February 2022 |
+| 📍 Location | Hyderabad, Telangana, India |
 
 ## 🎥 Our Business Activities
 
@@ -43,9 +43,9 @@ We are a creative film production and media business focused on producing, licen
 
 ## 📋 Business Classification
 
-| **Field**   | **Details**                                                                                                       |
-| :---------- | :---------------------------------------------------------------------------------------------------------------- |
-| HSN/SAC     | `997332`                                                                                                          |
+| Field | Details |
+|:---|:---|
+| HSN/SAC | `997332` |
 | Description | Licensing services for broadcasting and showing original films, sound recordings, radio and television programmes |
 
 ---
@@ -56,21 +56,18 @@ We are a creative film production and media business focused on producing, licen
 
 ## 📩 Contact & Connect
 
-\<div align="center">
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT%20US-D4AF37?style=for-the-badge&logo=gmail&logoColor=white)](mailto:patakapictures@gmail.com)
 
-\<a href="mailto\:patakapictures\@gmail.com"> \<img src="[https://img.shields.io/badge/EMAIL-CONTACT%20US-D4AF37?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-CONTACT%20US-D4AF37?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Contact us by email" /> \</a>
-
-\<img src="[https://img.shields.io/badge/LOCATION-Hyderabad%2C%20India-black?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/LOCATION-Hyderabad%2C%20India-black?style=for-the-badge\&logo=googlemaps\&logoColor=white)" alt="Hyderabad, India" />
+![Location](https://img.shields.io/badge/LOCATION-Hyderabad%2C%20India-black?style=for-the-badge)
 
 ---
 
-### 🏔️ MOUNT EVEREST PICTURES
+# 🏔️ MOUNT EVEREST PICTURES
 
 **Bringing Stories to Life.**
 
 *Dream Big. Create Bigger. Inspire Always.*
 
-\</div>
 
 
 
